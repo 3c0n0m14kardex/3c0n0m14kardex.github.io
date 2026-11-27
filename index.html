@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aplicación</title>
+  <meta name="referrer" content="no-referrer" />
+  <title>Registro de Convenios UMSA</title>
   <style>
     html, body {
       margin: 0;
@@ -11,6 +12,8 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
+      background: #f8fafc;
+      font-family: system-ui, -apple-system, sans-serif;
     }
     iframe {
       width: 100%;
@@ -18,13 +21,39 @@
       border: 0;
       display: block;
     }
+    .fallback-btn {
+      position: fixed;
+      bottom: 12px;
+      right: 12px;
+      z-index: 9999;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+      opacity: 0.9;
+    }
+    .fallback-btn:hover {
+      opacity: 1;
+    }
   </style>
 </head>
 <body>
   <iframe
+    id="appFrame"
     src="https://script.google.com/macros/s/AKfycbxCJhqYV4UPZhKkxHeWPZNYECvV2HL7UQ6YHi0inhmyx4gw0iRRrcfWd9sqWahhl17aoQ/exec"
-    allow="clipboard-read; clipboard-write; camera; microphone; geolocation"
+    referrerpolicy="no-referrer"
+    allow="clipboard-read; clipboard-write"
     loading="eager">
   </iframe>
+
+  <a class="fallback-btn"
+     href="https://script.google.com/macros/s/AKfycbxCJhqYV4UPZhKkxHeWPZNYECvV2HL7UQ6YHi0inhmyx4gw0iRRrcfWd9sqWahhl17aoQ/exec"
+     target="_top"
+     rel="noopener noreferrer">
+    Abrir directo ↗
+  </a>
 </body>
 </html>
